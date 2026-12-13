@@ -1,7 +1,6 @@
 <h1 align="center">Hi, I'm DeveloQueer</h1>
 <h3 align="center">A queer developer interested in improving people's lifes with tech</h3>
 
-<h3 align="left">Connect with me:</h3>
 <p align="left">
 </p>
 
